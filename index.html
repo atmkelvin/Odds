@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Aviator Predictor Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+    {
+      "imports": {
+        "lucide": "https://esm.sh/lucide@0.441.0"
+      }
+    }
+    </script>
+</head>
+<body>
+    <div id="app">
+        <header>
+            <div class="logo">
+                <i data-lucide="plane-takeoff"></i>
+                <span>AVIATOR PREDICTOR</span>
+            </div>
+            <div class="status-badge">
+                <span class="pulse"></span> LIVE
+            </div>
+        </header>
+
+        <main>
+            <div class="prediction-card">
+                <div class="card-header">
+                    <h2>NEXT ROUND PREDICTION</h2>
+                    <span id="algorithm-tag">V4.2 AI Engine</span>
+                </div>
+                
+                <div class="display-area">
+                    <div id="prediction-value">---</div>
+                    <div id="prediction-label">MULTIPLIER</div>
+                </div>
+
+                <div class="progress-container" id="loading-container" style="display: none;">
+                    <div class="progress-bar">
+                        <div id="progress-fill"></div>
+                    </div>
+                    <p id="loading-text">Analyzing server seeds...</p>
+                </div>
+
+                <button id="predict-btn">
+                    GENERATE PREDICTION
+                </button>
+            </div>
+
+            <div class="history-section">
+                <h3>ROUND HISTORY</h3>
+                <div id="history-list">
+                    <!-- History items will be injected here -->
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <span class="stat-label">ACCURACY</span>
+                    <span class="stat-value">94.8%</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">TOTAL ROUNDS</span>
+                    <span id="total-rounds">1,248</span>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>For entertainment purposes only. Practice responsible gaming.</p>
+        </footer>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
